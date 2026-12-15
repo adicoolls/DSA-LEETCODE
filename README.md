@@ -342,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0993-cousins-in-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [2236-root-equals-sum-of-children](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2236-root-equals-sum-of-children) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Depth-First Search
 |  |
@@ -432,6 +433,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0993-cousins-in-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [2236-root-equals-sum-of-children](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2236-root-equals-sum-of-children) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Breadth-First Search
 |  |
