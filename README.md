@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1695-maximum-erasure-value](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1695-maximum-erasure-value) |
+| [1732-find-the-highest-altitude](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1732-find-the-highest-altitude) |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 | [3452-sum-of-good-numbers](https://github.com/adicoolls/DSA-LEETCODE/tree/master/3452-sum-of-good-numbers) |
 | [3875-construct-uniform-parity-array-i](https://github.com/adicoolls/DSA-LEETCODE/tree/master/3875-construct-uniform-parity-array-i) |
@@ -484,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1248-count-number-of-nice-subarrays) |
+| [1732-find-the-highest-altitude](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1732-find-the-highest-altitude) |
 ## Dynamic Programming
 |  |
 | ------- |
