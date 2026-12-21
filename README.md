@@ -364,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0965-univalued-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0965-univalued-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0993-cousins-in-binary-tree) |
+| [1302-deepest-leaves-sum](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1302-deepest-leaves-sum) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2236-root-equals-sum-of-children) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2331-evaluate-boolean-binary-tree) |
@@ -412,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0965-univalued-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0965-univalued-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0993-cousins-in-binary-tree) |
+| [1302-deepest-leaves-sum](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1302-deepest-leaves-sum) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Binary Tree
@@ -463,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0965-univalued-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0965-univalued-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0993-cousins-in-binary-tree) |
+| [1302-deepest-leaves-sum](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1302-deepest-leaves-sum) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2236-root-equals-sum-of-children) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2331-evaluate-boolean-binary-tree) |
@@ -490,6 +493,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0965-univalued-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0965-univalued-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0993-cousins-in-binary-tree) |
+| [1302-deepest-leaves-sum](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1302-deepest-leaves-sum) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Prefix Sum
 |  |
