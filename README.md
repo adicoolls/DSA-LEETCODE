@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1695-maximum-erasure-value](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1695-maximum-erasure-value) |
 | [1732-find-the-highest-altitude](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1732-find-the-highest-altitude) |
+| [2401-longest-nice-subarray](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2401-longest-nice-subarray) |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 | [3452-sum-of-good-numbers](https://github.com/adicoolls/DSA-LEETCODE/tree/master/3452-sum-of-good-numbers) |
 | [3875-construct-uniform-parity-array-i](https://github.com/adicoolls/DSA-LEETCODE/tree/master/3875-construct-uniform-parity-array-i) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1695-maximum-erasure-value](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1695-maximum-erasure-value) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+| [2401-longest-nice-subarray](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2401-longest-nice-subarray) |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 ## String
 |  |
@@ -536,6 +538,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0137-single-number-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0222-count-complete-tree-nodes) |
+| [2401-longest-nice-subarray](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2401-longest-nice-subarray) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
