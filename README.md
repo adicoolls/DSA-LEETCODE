@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -381,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1448-count-good-nodes-in-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2236-root-equals-sum-of-children) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2331-evaluate-boolean-binary-tree) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -492,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1448-count-good-nodes-in-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2236-root-equals-sum-of-children) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2331-evaluate-boolean-binary-tree) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -521,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0993-cousins-in-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/0993-cousins-in-binary-tree) |
 | [1302-deepest-leaves-sum](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1302-deepest-leaves-sum) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/adicoolls/DSA-LEETCODE/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Prefix Sum
 |  |
 | ------- |
