@@ -11,24 +11,16 @@
  */
 class Solution {
 public:
-    void inorder(TreeNode* root, vector<int>& nums){
-        if(root == nullptr){
-            return ;
-        }
-        inorder(root->left, nums);
-        nums.push_back(root->val);
-        inorder(root->right, nums);
-    }
-
     int rangeSumBST(TreeNode* root, int low, int high) {
-        vector<int>nums;
-        inorder(root, nums);
-        int count = 0;
-        for(int i = 0; i<nums.size(); i++){
-            if(nums[i] >= low && nums[i] <= high){
-              count +=nums[i];
-            }
+        if(root == nullptr) return 0;
+
+        int sum = 0;
+
+        if(root->val >= low && root->val <= high) {
+            sum = root->val;
         }
-        return count;
+
+        return sum + rangeSumBST(root->left, low, high)
+                   + rangeSumBST(root->right, low, high);
     }
 };
